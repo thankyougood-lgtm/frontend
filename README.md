@@ -3,6 +3,8 @@
 A responsive lost-and-found website for the Haramaya University community. Students, staff, and visitors can browse lost and found item reports, submit a report, and find contact information for the campus desk.
 
 ## Pages
+Demo livehttps://thankyougood-lgtm.github.io/frontend
+
 
 - **Home** (`index.html`) — introduction and recently reported items.
 - **Lost Items** (`lost.html`) — browse open lost-item reports.
@@ -42,3 +44,4 @@ This is a static website and does not need a build step or package installation.
 ## Project note
 
 The report and contact forms are front-end demonstrations. They do not send or store information. Do not enter real private or sensitive information.
+ linke  website https://thankyougood-lgtm.github.io/frontend
